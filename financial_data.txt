@@ -1,2 +1,2 @@
-dailyRevenue=28600.0
+dailyRevenue=28600
 lastUpdate=2025-01-18
