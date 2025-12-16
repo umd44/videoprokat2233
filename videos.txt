@@ -1,0 +1,5 @@
+2001|The Matrix|Blu-ray|Science Fiction|1999|The Wachowskis|16+|100.0|800.0
+2002|Interstellar|Blu-ray|Science Fiction|2014|Christopher Nolan|12+|120.0|900.0
+2003|The Green Mile|DVD|Drama|1999|Frank Darabont|16+|80.0|500.0
+2004|The Lord of the Rings|Blu-ray|Fantasy|2001|Peter Jackson|12+|110.0|850.0
+2005|Alien|DVD|Horror|1979|Ridley Scott|18+|90.0|600.0
